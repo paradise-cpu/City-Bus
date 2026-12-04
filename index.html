@@ -18,7 +18,7 @@
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="27" rx="8" fill="currentColor"/><path d="M11 13h18v10H11zM12 27h3m10 0h3" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="13" cy="30" r="2" fill="#e9b875"/><circle cx="27" cy="30" r="2" fill="#e9b875"/></svg></span>
       <span class="brand-copy"><strong>city bus</strong><small>PHNOM PENH</small></span>
     </a>
-    <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <nav class="main-nav" id="main-nav" aria-label="Main navigation">
       <a href="#home" data-page="home" class="nav-link active" data-i18n="navHome">Home</a>
       <a href="#routes" data-page="routes" class="nav-link" data-i18n="navRoutes">Explore routes</a>
@@ -26,7 +26,7 @@
       <a href="#stops" data-page="stops" class="nav-link" data-i18n="navStops">Bus stops</a>
       <a href="#ride" data-page="ride" class="nav-link" data-i18n="navRide">How to ride</a>
     </nav>
-    <div class="top-actions"><button class="language-button" id="language-toggle" aria-label="Change language">ខ្មែរ <span class="chevron">⌄</span></button><button class="icon-button theme-toggle" id="theme-toggle" aria-label="Switch color theme">◐</button></div>
+    <div class="top-actions"><button class="language-button" id="language-toggle" aria-label="Change language">ខ្មែរ <span class="chevron" aria-hidden="true">⌄</span></button><button class="icon-button theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Switch color theme">◐</button></div>
   </header>
   <main id="main" tabindex="-1"><div class="loading"><span class="loader"></span> Preparing your city…</div></main>
   <footer class="footer">
@@ -35,5 +35,6 @@
   </footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="app.js" defer></script>
+  <script src="qa-enhancements.js" defer></script>
 </body>
 </html>

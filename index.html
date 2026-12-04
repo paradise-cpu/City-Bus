@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d36">
+  <meta name="description" content="A clearer, friendlier way to explore Phnom Penh by bus. Plan a journey, explore demonstration routes and learn how to ride.">
+  <title>City Bus — Phnom Penh, made easier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Cambodia City Bus home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="5" y="7" width="30" height="27" rx="8" fill="currentColor"/><path d="M11 13h18v10H11zM12 27h3m10 0h3" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="13" cy="30" r="2" fill="#e9b875"/><circle cx="27" cy="30" r="2" fill="#e9b875"/></svg></span>
+      <span class="brand-copy"><strong>city bus</strong><small>PHNOM PENH</small></span>
+    </a>
+    <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home" data-page="home" class="nav-link active" data-i18n="navHome">Home</a>
+      <a href="#routes" data-page="routes" class="nav-link" data-i18n="navRoutes">Explore routes</a>
+      <a href="#map" data-page="map" class="nav-link" data-i18n="navMap">Bus map</a>
+      <a href="#stops" data-page="stops" class="nav-link" data-i18n="navStops">Bus stops</a>
+      <a href="#ride" data-page="ride" class="nav-link" data-i18n="navRide">How to ride</a>
+    </nav>
+    <div class="top-actions"><button class="language-button" id="language-toggle" aria-label="Change language">ខ្មែរ <span class="chevron">⌄</span></button><button class="icon-button theme-toggle" id="theme-toggle" aria-label="Switch color theme">◐</button></div>
+  </header>
+  <main id="main" tabindex="-1"><div class="loading"><span class="loader"></span> Preparing your city…</div></main>
+  <footer class="footer">
+    <div class="footer-main"><a class="brand brand-inverse" href="#home"><span class="brand-mark" aria-hidden="true">▰</span><span class="brand-copy"><strong>city bus</strong><small>PHNOM PENH</small></span></a><p data-i18n="footerLine">A simpler way to move around the city.</p><div class="footer-links"><a href="#ride" data-page="ride">How to ride</a><a href="#updates" data-page="updates">Service updates</a><a href="#settings" data-page="settings">Preferences</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Cambodia City Bus concept</span><span class="demo-disclaimer">Prototype · Sample information only</span></div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
